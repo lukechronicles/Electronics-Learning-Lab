@@ -1,4 +1,4 @@
-# Arduino-Learning-Lab
+# Electronics-Learning-Lab
 Welcome to my electronics engineering portfolio.
 
 This repository documents my journey into electronics, embedded systems, and hardware development through hands-on experimentation and independent projects.
